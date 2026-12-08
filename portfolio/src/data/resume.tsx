@@ -161,7 +161,7 @@ export const DATA = {
         {
       company: "Rocketlane",
       href: "https://rocketlane.com",
-      badges: ["AdTech"],
+      badges: ["PSA", "B2B SaaS"],
       location: "Delhi, India",
       title: "Senior Software Engineer",
       logoUrl: "/rocketlane.svg",
