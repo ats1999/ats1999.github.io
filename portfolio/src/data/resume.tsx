@@ -158,6 +158,17 @@ export const DATA = {
   },
 
   work: [
+        {
+      company: "Rocketlane",
+      href: "https://rocketlane.com",
+      badges: ["AdTech"],
+      location: "Delhi, India",
+      title: "Senior Software Engineer",
+      logoUrl: "/rocketlane.svg",
+      start: "Dec 2025",
+      end: "Present",
+      description: "Building Rocketlane — a B2B Professional Services Automation (PSA) platform"
+    },
     {
       company: "AdPushup",
       href: "https://adpushup.com",
@@ -166,7 +177,7 @@ export const DATA = {
       title: "Software Engineer",
       logoUrl: "/adpushup.png",
       start: "Jan 2022",
-      end: "Present",
+      end: "Dec 2025",
       description:
         "At AdPushup, I design and develop cutting-edge AdTech solutions, optimize programmatic advertising systems, conduct POCs, and integrate with third-party ad exchanges to deliver high-performance, low-latency solutions.",
     },
